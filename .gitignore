@@ -16,3 +16,7 @@ coverage/
 # OS
 Thumbs.db
 
+# Keep snapshots folder - don't ignore it
+!snapshots/
+!snapshots/**
+

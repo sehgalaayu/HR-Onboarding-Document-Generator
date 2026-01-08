@@ -2,6 +2,26 @@
 
 A simple AI-powered system for generating customized onboarding documents for new employees.
 
+## Screenshots
+
+### Main Application Interface
+![Main Interface](snapshots/Screenshot%202026-01-08%20at%206.28.50%20PM.JPG)
+
+### Employee Information Form
+![Employee Form](snapshots/Screenshot%202026-01-08%20at%206.32.54%20PM.JPG)
+
+### Template Selection
+![Template Selection](snapshots/Screenshot%202026-01-08%20at%206.33.00%20PM.JPG)
+
+### Additional Clauses Selection
+![Clause Selection](snapshots/Screenshot%202026-01-08%20at%206.33.05%20PM.JPG)
+
+### Document Preview
+![Document Preview](snapshots/Screenshot%202026-01-08%20at%206.33.09%20PM.JPG)
+
+### Generated PDF Document
+![Generated PDF](snapshots/Screenshot%202026-01-08%20at%206.33.29%20PM.JPG)
+
 ## Features
 
 - 📝 Select onboarding templates and clauses
